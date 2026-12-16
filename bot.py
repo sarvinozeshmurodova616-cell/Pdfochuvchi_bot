@@ -9,7 +9,7 @@ from aiogram.types import FSInputFile, Message
 
 logging.basicConfig(level=logging.INFO)
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "BU_YERGA_BOT_TOKEN_YOZING")
+BOT_TOKEN = os.getenv("BOT_TOKEN", "9266817240:AAHroXPL6GYPTIueh-RcIchaxr9X2x-Z23g")
 
 dp = Dispatcher()
 
